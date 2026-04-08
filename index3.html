@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="Estilos/estilos3.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <a href="index.html" target="_parent" class="boton_volver">← Volver</a>
+        
+        <h2>Calculadora</h2>
+        
+        <div class="calculator">
+            <input type="text" id="pantalla" class="calculator-display" readonly>
+            
+            <div class="calculator-buttons">
+                <button class="boton_calc boton_limpiar" onclick="limpiar()">C</button>
+                <button class="boton_calc boton_operador" onclick="agregarOperador('/')">/</button>
+                <button class="boton_calc boton_operador" onclick="agregarOperador('*')">*</button>
+                <button class="boton_calc boton_operador" onclick="agregarOperador('-')">-</button>
+                
+                <button class="boton_calc" onclick="agregarNumero('7')">7</button>
+                <button class="boton_calc" onclick="agregarNumero('8')">8</button>
+                <button class="boton_calc" onclick="agregarNumero('9')">9</button>
+                <button class="boton_calc boton_operador" onclick="agregarOperador('+')">+</button>
+                
+                <button class="boton_calc" onclick="agregarNumero('4')">4</button>
+                <button class="boton_calc" onclick="agregarNumero('5')">5</button>
+                <button class="boton_calc" onclick="agregarNumero('6')">6</button>
+                <button class="boton_calc" onclick="agregarNumero('.')">.</button>
+                
+                <button class="boton_calc" onclick="agregarNumero('1')">1</button>
+                <button class="boton_calc" onclick="agregarNumero('2')">2</button>
+                <button class="boton_calc" onclick="agregarNumero('3')">3</button>
+                <button class="boton_calc boton_igual" onclick="calcular()">=</button>
+                
+                <button class="boton_calc" onclick="agregarNumero('0')" style="grid-column: span 2;">0</button>
+                <button class="boton_calc boton_borrar" onclick="borrarUltimo()">←</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="Estilos/script.js"></script>
+</body>
+</html>

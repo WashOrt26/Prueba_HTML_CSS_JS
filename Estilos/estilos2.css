@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    padding: 20px;
+}
+
+.boton_volver {
+    background: #e4e6eb;
+    color: #050505;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.boton_volver:hover {
+    background: #d0d2d7;
+}
+
+.cover-photo {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 0;
+    height: 250px;
+    background: #ccc;
+    border-radius: 8px 8px 0 0;
+}
+
+.cover-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.facebook-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-section {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    margin-top: -75px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-bottom: 15px;
+}
+
+.profile-header-info h1 {
+    font-size: 28px;
+    color: #050505;
+    margin-bottom: 5px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #65676b;
+    margin-bottom: 15px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.boton_accion {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #e4e6eb;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.boton_accion:hover {
+    background: #d0d2d7;
+}
+
+.hobbies-section {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+.hobbies-section h3 {
+    font-size: 14px;
+    color: #65676b;
+    margin-bottom: 10px;
+}
+
+.hobbies-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.hobbies-list li {
+    background: #e4e6eb;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #050505;
+}
+
+@media (max-width: 600px) {
+    .profile-pic {
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile-header-info h1 {
+        font-size: 20px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .boton_accion {
+        width: 100%;
+    }
+}
